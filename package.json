@@ -1,0 +1,14 @@
+{
+  "name": "single-nextjs-npm-rsc-webpack",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "npx fix-react2shell-next --dry-run --json",
+    "fix": "npx fix-react2shell-next --json"
+  },
+  "dependencies": {
+    "react": "19.0.1",
+    "react-dom": "19.0.1",
+    "react-server-dom-webpack": "19.0.1"
+  }
+}
