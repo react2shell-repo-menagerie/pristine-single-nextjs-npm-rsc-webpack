@@ -2,7 +2,7 @@
  * Simple React Server Components example using react-server-dom-webpack.
  *
  * This file demonstrates direct usage of the react-server-dom-webpack package
- * without Next.js, testing the CVE-2025-66478 vulnerability in isolation.
+ * without Next.js, testing the CVE-2025-55182 vulnerability in isolation.
  */
 
 // Note: This is a minimal example - in a real app you would:

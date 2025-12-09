@@ -3,7 +3,7 @@
 This project contains pristine versions of React and react-server-dom-webpack without any known vulnerabilities.
 
 ## Project Type
-Project with react-server-dom-webpack only (no Next.js) to test RSC package vulnerability
+Project with react-server-dom-webpack only (no Next.js) to test CVE-2025-55182 RSC vulnerability
 
 ## Key Difference from Other Test Cases
 
@@ -25,10 +25,12 @@ when the package is used as a direct dependency.
 
 ## Vulnerability Details
 
-CVE-2025-66478 affects the React Server Components packages:
+CVE-2025-55182 affects the React Server Components packages:
 - react-server-dom-webpack
 - react-server-dom-turbopack
 - react-server-dom-parcel
+
+This is distinct from CVE-2025-66478 which affects Next.js itself.
 
 Vulnerable versions: 19.0.0, 19.1.0, 19.1.1, 19.2.0
 Fixed versions: 19.0.1, 19.1.2, 19.2.1
